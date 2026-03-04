@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> TASK MANAGER</h1>
+    <div class="container">
+        <div class="card">
+            <input type="text" id="taskInput" placeholder="Task to be done...">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <div class="card">
+            
+            <div>
+                <button id="allBtn">All</button>
+                <button id="completedBtn">Completed</button>
+                <button id="pendingBtn">Pending</button>
+            </div>
+
+    
+            <p id="taskCounter">Total Tasks: 0</p>
+
+            
+            <ul id="taskList"></ul>
+            <p id="taskdisplay">No tasks available</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
